@@ -1,0 +1,26 @@
+# Everything with personal or third-party data stays local:
+# transcripts (raw and anonymised), alias key, proposal PDFs with student IDs,
+# supervisor feedback, copyrighted papers, coding sheets with verbatim quotes.
+private/
+
+# Belt and braces: never commit source documents or recordings anywhere
+*.pdf
+*.docx
+*.doc
+*.m4a
+*.mp3
+*.mp4
+*.wav
+*.webm
+
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+node_modules/
+.venv/
+venv/
+*.log
+.ipynb_checkpoints/

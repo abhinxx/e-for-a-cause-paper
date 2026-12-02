@@ -1,6 +1,6 @@
 # Section 4: analysis method
 
-Decided 2 December 2026. This file is the reference for how we code the five interviews and how Section 4 (Findings) is built. It contains no transcript text.
+Decided 2 December 2026. This file is the reference for how we code the five interviews and how Section 4 (Results) is built. It contains no transcript text.
 
 ## Decision
 

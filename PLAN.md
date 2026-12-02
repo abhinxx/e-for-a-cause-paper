@@ -6,12 +6,16 @@ Status: 2 December 2026. Transcripts converted, anonymised and independently che
 
 | Section | Content | Owner | Needs from others |
 |---|---|---|---|
-| 1 Introduction | Problem, motivation, RQ (adapted from proposal 1 and 3) | tbd | Final findings summary (from 4) |
-| 2 Theoretical background | EE and uncertainty, student clubs, hidden curriculum (proposal 2) | tbd | Nothing; can start now |
-| 3 Method | Case, sample table, interviews, analysis steps, insider role | tbd | Sample table and analysis steps (from 4) |
-| **4 Findings** | **Data structure, quotes table, findings per dimension, process model** | **Abhinav** | Section 2 concepts to name themes against |
-| 5 Discussion | Contributions (clubs, hidden curriculum, uncertainty), limitations | tbd | Process model and surprises (from 4) |
-| 6 Conclusion | Answer to the RQ, future research | tbd | Everything |
+| 1 Introduction | Problem, motivation, RQ (adapted from proposal 1 and 3) | Franka | One-paragraph summary of results (from 4) |
+| 2 Theoretical background | EE and uncertainty, student clubs, hidden curriculum (proposal 2) | Franka | Nothing; can start now |
+| 3 Method | Case, sample, interviews, analysis steps, insider role | Franka | `analysis/method.md` and sample description (from Abhinav, who designed the method in the proposal and reviews this section) |
+| **4 Results** | **Data structure, quote table, results per dimension, unwritten rules, model** | **Abhinav** | Section 2 concepts to name themes against |
+| 5 Discussion | Meaning of results against the literature, the three contributions, limitations | Tanja | Results at three levels, model, surprises, limitations (from 4) |
+| 6 Conclusion | Answer to the RQ, future research | Tanja | Everything |
+
+Proposal split for reference: Abhinav wrote proposal Sections 3 (Research Question) and 4 (Qualitative Design).
+
+What comes out of the data and how strong each claim can be: [`analysis/results-map.md`](analysis/results-map.md).
 
 The paper text lives in the team's Typst project. This repository holds the analysis that feeds it.
 
@@ -43,7 +47,7 @@ Full texts to download through the library (for exact page numbers; save to `pri
 ## 4. Issues found in the data that the paper must handle
 
 - **No organiser interview.** The proposal planned one organiser for the official view. Replacement: a short document analysis of public programme material (website, application page, social posts) as the "official curriculum" baseline. This must be stated in Section 3.
-- **The sample differs from the proposal's criterion** ("joined solo, formed a team"). Only D clearly fits. A joined with a team and later split; B joined solo and was not selected at the midterm; C and E joined solo and are still mostly solo. Section 3 should report this honestly and use the variation (team split, cut at midterm) as contrast rather than hide it.
+- **The sample differs from the proposal's criterion** ("joined solo, formed a team"). Only one member clearly fits; the others joined with a team and split, left the programme at the midterm, or are still mostly solo. Section 3 should report this honestly and use the variation as contrast rather than hide it. Per-member details stay in the private sample table.
 - **Insider role.** Two transcripts mention the insider author by name (now blurred). The analysis must make sure his reading does not dominate any interview where he is personally involved.
 - **Interview E** has no date or duration in the file.
 - **Interview lengths** were 25 to 40 minutes, below the 45 to 60 minutes stated in the proposal.
@@ -53,8 +57,8 @@ Full texts to download through the library (for exact page numbers; save to `pri
 | When | What | Who |
 |---|---|---|
 | Week of 2 Dec | Repo, transcripts, method decided, codebook v0 | Abhinav |
-| By 6 Dec | Quotes checked against audio; official-material baseline collected | Interviewers; tbd |
-| By 9 Dec | Double coding of all five interviews; first-order list frozen | Abhinav + one teammate |
+| By 6 Dec | Quotes checked against audio; public programme material collected for the official-message check | Interviewers; Tanja |
+| By 9 Dec | Double coding of all five interviews; first-order list frozen | Abhinav + second coder (tbd) |
 | By 11 Dec | Data structure figure and process model drafted; shared with Section 3 and 5 owners | Abhinav |
 | By 14 Dec | Section 4 draft in Typst | Abhinav |
 | By 16 Dec | Full paper read-through; consistency of RQ, terms and aliases across sections | All |

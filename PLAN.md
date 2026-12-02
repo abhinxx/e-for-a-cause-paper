@@ -39,7 +39,7 @@ Decided: Gioia methodology as in the proposal, applied without template claims (
 
 Full texts to download through the library (for exact page numbers; save to `private/sources/literature/`, not the repo):
 
-1. Gioia, Corley & Hamilton (2013), ORM 16(1): the method we cite most.
+1. Gioia, Corley & Hamilton (2013), ORM 16(1): the method we cite most. **Have it** (with Eisenhardt 1989, Langley & Abdallah 2011, Gibbert & Ruigrok 2010 and others from the team folder).
 2. Gioia et al. (2022), JMI 31(3), "A curated debate" on templates.
 3. Pratt, Sonenshein & Feldman (2022), ORM 25(2), "Moving beyond templates".
 4. Pratt (2009), AMJ 52(5), "For the lack of a boilerplate" (power and proof quotes).

@@ -4,7 +4,7 @@
 
 **In one paragraph:** we turn about 16,000 words of member talk into three levels of results. The **primary** result answers the research question: through which community practices members learn to cope with uncertainty. The **secondary** result is the hidden curriculum: the unwritten rules behind that learning, and what they cost. The **tertiary** results are contrasts and open questions that we only report as ideas for future research. The rule for each level is how much evidence it needs, so that we can still reach a clear conclusion with only five interviews.
 
-The method details (coding steps, sheet columns, checks) are in [`method.md`](method.md). This file explains what comes out of the analysis and how strong each claim can be.
+How the coding is actually done (tools, scripts, data cleaning, worked examples from transcript to finding) is in [`how-we-code.md`](how-we-code.md). The methodological reasoning is in [`method.md`](method.md). This file explains what comes out of the analysis and how strong each claim can be.
 
 ---
 
@@ -42,11 +42,11 @@ flowchart TB
     R3 --> S5["Short Section 4.5<br/>then Discussion and<br/>future research"]
 ```
 
-| Level | Claim we make | Evidence rule | Goes into |
-|---|---|---|---|
-| **Primary** | "Members learn to cope with uncertainty through X" | Theme raised by **at least 4 of 5** members, with **at least two concrete episodes** where a practice led to a change | Section 4.1 to 4.3, Figures 1 and 2; the core of the conclusion |
-| **Secondary** | "An unwritten rule in the community is X, and it costs Y" | Norm described by **at least 2** members **and** not found in the public programme material collected on a stated date | Section 4.4, Table 3; feeds the hidden-curriculum contribution |
-| **Tertiary** | "One case suggests X; future research should check" | One member only, or members contradict each other | One short subsection, then Discussion and limitations |
+| Level | Claim we make | Evidence rule | Example from our data | Goes into |
+|---|---|---|---|---|
+| **Primary** | "Members learn to cope with uncertainty through X" | Theme raised by **at least 4 of 5** members, with **at least two concrete episodes** where a practice led to a change | Peers' weekly progress resets what members think is possible (Persons C and D, about 4 of 5 on a first read) | Section 4.1 to 4.3, Figures 1 and 2; the core of the conclusion |
+| **Secondary** | "An unwritten rule in the community is X, and it costs Y" | Norm described by **at least 2** members **and** not found in the public programme material collected on a stated date | "You have to work hard, and there's no way around it" (Person E): no limit on hours, effort shows at the midterm | Section 4.4, Table 3; feeds the hidden-curriculum contribution |
+| **Tertiary** | "One case suggests X; future research should check" | One member only, or members contradict each other | Selection rewards buzzwords and appearances (Person B only) | One short subsection, then Discussion and limitations |
 
 Counting members ("4 of 5") only tells us how widely a theme is shared. It is not a statistic and the paper should say so.
 

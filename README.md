@@ -15,12 +15,14 @@ Seminar paper for the **Advanced Seminar Entrepreneurship for a Cause**, TUM Sch
 |---|---|
 | `PLAN.md` | Working plan: paper structure, who writes what, the analysis steps for Section 4, timeline and open decisions |
 | `materials/interview-guide.md` | The interview guide used for all five interviews |
-| `analysis/results-map.md` | **Start here.** Charts of what we do with the data, the three levels of results and the evidence each needs, candidate findings, and who needs what from whom |
+| `analysis/how-we-code.md` | **Start here.** How we actually code the interviews: tools, pipeline, data cleaning, the coding sheet, worked examples from transcript to finding |
+| `tools/` | Two Python scripts: `segment.py` (transcripts to coding sheet) and `summarise.py` (coded sheet to data structure and counts). They contain no data |
+| `analysis/results-map.md` | The three levels of results and the evidence each needs, candidate findings, and who needs what from whom |
 | `analysis/method.md` | How we code the interviews and build Section 4 (Results): steps, figure and table formats, checks |
 
 ## Data protection
 
-Interview transcripts are **not** in this repository, not even in anonymised form. Participants were told that recordings and transcripts are kept confidential and shared only with the supervisor. Transcripts, the alias key, source documents and any coding sheet that contains verbatim quotes stay in a local `private/` folder that git ignores. Quotes appear only in the paper itself, under aliases (Person A to E).
+Interview transcripts are **not** in this repository, not even in anonymised form. Participants were told that recordings and transcripts are kept confidential and shared only with the supervisor. Transcripts, the alias key, source documents and any coding sheet that contains verbatim quotes stay in a local `private/` folder that git ignores. Quotes appear in the paper under aliases (Person A to E); this repository shows only a few short, anonymised example quotes to explain the method.
 
 ## Disclosure
 

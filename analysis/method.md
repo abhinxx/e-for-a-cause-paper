@@ -1,6 +1,6 @@
 # Section 4: analysis method
 
-Decided 2 December 2026. This file is the reference for how we code the five interviews and how Section 4 (Results) is built. It contains no transcript text.
+Decided 2 December 2026. This file gives the methodological reasoning (why Gioia, which rules, which checks). For the practical how-to (tools, scripts, coding sheet, worked examples) see [`how-we-code.md`](how-we-code.md).
 
 ## Decision
 

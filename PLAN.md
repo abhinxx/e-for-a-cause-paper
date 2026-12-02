@@ -1,6 +1,6 @@
 # Plan of action
 
-Status: 2 December 2026. Transcripts converted and anonymised (local only). Paper guidelines not yet received; the structure below is a proposal until they arrive. Submission date to be confirmed (around 18 December 2026, based on "four more weeks" on 20 November).
+Status: 2 December 2026. Transcripts converted, anonymised and independently checked (local only). Analysis method decided (`analysis/method.md`). Paper guidelines not yet received; the structure below is a proposal until they arrive. Submission date to be confirmed (around 18 December 2026, based on "four more weeks" on 20 November).
 
 ## 1. Paper structure and owners
 
@@ -19,27 +19,26 @@ The paper text lives in the team's Typst project. This repository holds the anal
 
 These are the interfaces. Each is a file in `analysis/` (or the private coding sheet) that the other owners can use without reading the transcripts.
 
-1. **Sample table** (for Section 3): alias, how they joined (solo or team, with or without an idea), team status at interview, prior entrepreneurship course, interview length, interviewer.
+1. **Sample table** (for Section 3): alias, how they joined (solo or team, with or without an idea), team status at interview, prior entrepreneurship course, interview length. Kept private and in the Typst project, because together these details identify members of the batch.
 2. **Codebook** (for Section 3): code names, definitions, examples paraphrased, not quoted.
 3. **Data structure figure** (Section 4, Figure 1): first-order concepts, second-order themes, aggregate dimensions, in the Gioia layout.
 4. **Representative quotes table** (Section 4, Table 2): two to three short quotes per second-order theme, labelled by alias. Lives in the Typst project, not in this public repo.
 5. **Process model** (end of Section 4, used by Section 5): how community practices lead to what members learn about coping with uncertainty, including the downsides.
 6. **Limitations list** (for Section 5): sample deviations, no organiser interview, insider role, AI transcription.
 
-## 3. Section 4 analysis steps
+## 3. Section 4 analysis method
 
-To be refined with the method research now running. Draft:
+Decided: Gioia methodology as in the proposal, applied without template claims (no saturation, no agreement score, model labelled tentative). Full steps, coding sheet columns, figure and table formats, and trustworthiness checks are in [`analysis/method.md`](analysis/method.md).
 
-1. **Check quotes against audio.** The interviewer who holds each recording checks every passage we plan to quote. All five transcripts are automatic transcriptions.
-2. **Cut each interview into episodes.** An episode is one concrete situation of uncertainty: what happened, what the member did, who they went to, how others reacted, what they now do differently.
-3. **Open coding in the informants' own words** (first-order concepts). Two coders per interview: Abhinav plus one teammate. Disagreements are discussed and the decision is written down, rather than measured with an agreement score.
-4. **Two separate layers**, as promised in the proposal: *community practices* (what happens in the programme) and *learning* (what members now do differently). A link between them is coded only when an episode shows one led to the other.
-5. **Hidden-curriculum flag.** Mark norms members describe ("you have to put in the hard work", "pivoting is part of the process") and check each against the programme's official material. A norm that official material never states counts as hidden curriculum.
-6. **Group first-order concepts into second-order themes**, named with concepts from Section 2 where they fit.
-7. **Group themes into two to four aggregate dimensions** and draw the data structure figure.
-8. **Look for evidence that does not fit.** This covers Person B, who is critical and was cut at the midterm, and alternative explanations such as earlier start-ups, research careers or banking. Report it rather than smoothing it out.
-9. **Build the process model** from the linked episodes.
-10. **Write the findings**, one subsection per aggregate dimension, with short quotes in the text and the rest in Table 2.
+Full texts to download through the library (for exact page numbers; save to `private/sources/literature/`, not the repo):
+
+1. Gioia, Corley & Hamilton (2013), ORM 16(1): the method we cite most.
+2. Gioia et al. (2022), JMI 31(3), "A curated debate" on templates.
+3. Pratt, Sonenshein & Feldman (2022), ORM 25(2), "Moving beyond templates".
+4. Pratt (2009), AMJ 52(5), "For the lack of a boilerplate" (power and proof quotes).
+5. O'Connor & Joffe (2020), IJQM 19 (double coding without a score). Open access.
+6. Magnani & Gioia (2023), IBR 32(2) (Gioia in entrepreneurship research).
+7. Gehman et al. (2018), JMI 27(3) (Gioia vs Eisenhardt vs Langley), optional.
 
 ## 4. Issues found in the data that the paper must handle
 

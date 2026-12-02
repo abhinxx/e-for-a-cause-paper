@@ -15,6 +15,7 @@ Seminar paper for the **Advanced Seminar Entrepreneurship for a Cause**, TUM Sch
 |---|---|
 | `PLAN.md` | Working plan: paper structure, who writes what, the analysis steps for Section 4, timeline and open decisions |
 | `materials/interview-guide.md` | The interview guide used for all five interviews |
+| `analysis/method.md` | How we code the interviews and build Section 4 (Findings): steps, figure and table formats, checks |
 
 ## Data protection
 

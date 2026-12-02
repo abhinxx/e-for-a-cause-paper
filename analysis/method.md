@@ -50,6 +50,7 @@ The codebook (code name, definition, include/exclude rule, paraphrased example) 
 ## Trustworthiness (for Section 3)
 
 - A data record: transcripts, memos, the coding sheet and the change log, kept privately (Corley & Gioia, 2004, p. 184).
+- The insider author conducted none of the interviews; teammates did, so he did not shape what members said.
 - Assumptions memo written by the insider author before coding.
 - Decision log of every merge, rename and drop during coding.
 - Peer debriefing: the two teammates check each theme against its quotes and challenge it (step 7).

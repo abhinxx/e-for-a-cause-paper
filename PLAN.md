@@ -1,6 +1,6 @@
 # Plan of action
 
-Status: 2 December 2026. Transcripts converted, anonymised and independently checked (local only). Analysis method decided (`analysis/method.md`). Paper guidelines not yet received; the structure below is a proposal until they arrive. Submission date to be confirmed (around 18 December 2026, based on "four more weeks" on 20 November).
+Status: 2 December 2026. Transcripts converted, anonymised and independently checked (local only). Analysis method decided (`analysis/method.md`). Course rules (slide 16): paper of **18 (±2) pages of text** including main tables and figures (references and appendices extra), plus a **15-minute presentation** in which every member speaks, plus an **individual contribution form**. **All due via Moodle by 16 December, 12am; one submission per team.** We treat that as the end of 15 December.
 
 ## 1. Paper structure and owners
 
@@ -8,12 +8,15 @@ Status: 2 December 2026. Transcripts converted, anonymised and independently che
 |---|---|---|---|
 | 1 Introduction | Problem, motivation, RQ (adapted from proposal 1 and 3) | Franka | One-paragraph summary of results (from 4) |
 | 2 Theoretical background | EE and uncertainty, student clubs, hidden curriculum (proposal 2) | Franka | Nothing; can start now |
-| 3 Method | Case, sample, interviews, analysis steps, insider role | Franka | `analysis/method.md` and sample description (from Abhinav, who designed the method in the proposal and reviews this section) |
+| 3 Method: research design and case | Why a single case, the programme as a type, uncertainty definition | Franka | Nothing |
+| 3 Method: data collection and analysis | Sample, interviews, coding steps, insider role, checks | Abhinav | Nothing |
 | **4 Results** | **Data structure, quote table, results per dimension, unwritten rules, model** | **Abhinav** | Section 2 concepts to name themes against |
 | 5 Discussion | Meaning of results against the literature, the three contributions, limitations | Tanja | Results at three levels, model, surprises, limitations (from 4) |
 | 6 Conclusion | Answer to the RQ, future research | Tanja | Everything |
 
-Proposal split for reference: Abhinav wrote proposal Sections 3 (Research Question) and 4 (Qualitative Design).
+Rule of thumb: anything that touches the interview data is Abhinav's; literature and framing are Franka's; meaning and conclusions are Tanja's. Proposal split for reference: Abhinav wrote proposal Sections 3 (Research Question) and 4 (Qualitative Design).
+
+**Page budget (18 pages of text, figures and tables included):** Introduction 1.5 · Theory 3.5 · Method 2.5 · Findings 6 · Discussion 3.5 · Conclusion 1.
 
 What comes out of the data and how strong each claim can be: [`analysis/results-map.md`](analysis/results-map.md).
 
@@ -56,10 +59,11 @@ Full texts to download through the library (for exact page numbers; save to `pri
 
 | When | What | Who |
 |---|---|---|
-| Week of 2 Dec | Repo, transcripts, method decided, codebook v0 | Abhinav |
-| By 6 Dec | Quotes checked against audio; public programme material collected for the official-message check | Interviewers; Tanja |
-| By 9 Dec | Double coding of all five interviews; first-order list frozen | Abhinav + second coder (tbd) |
-| By 11 Dec | Data structure figure and process model drafted; shared with Section 3 and 5 owners | Abhinav |
-| By 14 Dec | Section 4 draft in Typst | Abhinav |
-| By 16 Dec | Full paper read-through; consistency of RQ, terms and aliases across sections | All |
-| Deadline | Submission | All |
+| By 4 Dec | Assumptions memo; public programme material saved with date (official-message check) | Abhinav |
+| By 6 Dec | All five interviews coded; first-order list frozen | Abhinav |
+| By 7 Dec | Quotes checked against audio | Interviewers |
+| By 8 Dec | Data structure, unwritten-rules table, model drafted; team checks themes against quotes | Abhinav; Franka and Tanja check |
+| By 10 Dec | Section 4 and data parts of Section 3 drafted; handed to Tanja for Discussion | Abhinav |
+| By 13 Dec | Full draft; page count checked against 18 (±2) | All |
+| 14 to 15 Dec | Slides (every member speaks), contribution form, final read-through, PDF | All |
+| **15 Dec, 23:59** | Upload to Moodle (official: 16 Dec, 12am) | One person, tbd |

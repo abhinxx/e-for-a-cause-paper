@@ -108,8 +108,8 @@ The model shows links that members themselves describe. It does not claim cause 
 
 ```mermaid
 flowchart LR
-    F["Franka<br/>1 Introduction<br/>2 Theory<br/>3 Method"] -- "concepts to name themes" --> A["Abhinav<br/>4 Results"]
-    A -- "method.md, coding procedure,<br/>sample description" --> F
+    F["Franka<br/>1 Introduction<br/>2 Theory<br/>3 Design and case"] -- "concepts to name themes" --> A["Abhinav<br/>3 Data and analysis<br/>4 Results"]
+    A -- "one-paragraph summary<br/>of results" --> F
     A -- "primary, secondary, tertiary results,<br/>model, surprises, limitations" --> T["Tanja<br/>5 Discussion<br/>6 Conclusion"]
     T -- "which contributions she argues,<br/>so results cover them" --> A
 ```
@@ -117,6 +117,7 @@ flowchart LR
 **Boundary between Results and Discussion.** Section 4 reports what members said and how the themes connect, with quotes. It names concepts but does not argue with the literature. Section 5 says what the results mean against the literature (Pittaway et al., 2015; Farny et al., 2016; Borges et al., 2017; Frederiksen, 2025) and states the contributions planned in the proposal.
 
 **What each person can start now:**
-- **Franka:** Introduction and Theory from the proposal; Method from [`method.md`](method.md).
-- **Tanja:** the Discussion skeleton around the three contributions in the proposal (student clubs, hidden curriculum, uncertainty); collect the public programme material for the official-message check.
-- **Abhinav:** codebook from the first interview, then coding of all five.
+- **Franka:** Introduction, Theory, and the research design and case part of Method, from the proposal.
+- **Tanja:** the Discussion skeleton around the three contributions in the proposal (student clubs, hidden curriculum, uncertainty), and the Conclusion outline.
+- **Abhinav:** assumptions memo, public programme material, then coding of all five interviews, then Section 4 and the data part of Section 3.
+- **Franka and Tanja together:** check each theme against its quotes once the data structure exists (about 8 December).

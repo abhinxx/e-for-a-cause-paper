@@ -7,7 +7,7 @@ Decided 2 December 2026. This file is the reference for how we code the five int
 We use the **Gioia methodology** (Gioia et al., 2013), as stated in the approved proposal, but as a set of practices rather than a fixed template. In practice that means three outputs: a data structure, a grounded model and a findings narrative (Magnani & Gioia, 2023). Pratt et al. (2022) and the Gioia et al. (2022) debate warn against copying the format to look rigorous. So we take three rules from that debate:
 
 - **No saturation claim.** Five interviews with members who differ a lot cannot show saturation. Guest et al. (2006) found codebooks stabilising at about 12 interviews even in homogeneous samples. We say what five accounts show and no more.
-- **No agreement score.** We double-code and discuss every disagreement, and keep a log (O'Connor & Joffe, 2020). Neither blueprint paper reports an inter-coder score either.
+- **One coder, no agreement score.** Abhinav codes all five interviews. Coding is the tool; the team checks the results it produces (step 7). Gioia et al. (2013, p. 22) do not consider inter-coder agreement necessary, because the data-structuring steps themselves provide the rigour, and neither blueprint paper reports a score.
 - **The model is tentative.** It is built from the members' own retrospective stories, so we call it a set of *reported* links between practices and learning, not a tested causal model.
 
 Alternative considered: reflexive thematic analysis (Braun & Clarke, 2006, 2021). We do not switch, for two reasons. The proposal and the supervisor already accepted Gioia. And mixing that approach, which rejects codebooks and agreement checks, with a Gioia data structure would make the method section inconsistent.
@@ -15,18 +15,15 @@ Alternative considered: reflexive thematic analysis (Braun & Clarke, 2006, 2021)
 ## Steps
 
 1. **Audio check.** The interviewer who holds each recording checks every passage we plan to quote. All transcripts are automatic. Two short turns in D are marked `[speaker uncertain]`.
-2. **First read and memo.** Each coder reads all five transcripts and writes a short memo per interview: what stood out, what surprised them, and their own assumptions. The insider author writes his assumptions down *before* coding (proposal, Section 4).
+2. **Assumptions memo, then first read.** Because Abhinav was a member of the batch and is the only coder, he writes down his own expectations *before* coding (proposal, Section 4). He then reads all five transcripts and writes a short memo per interview: what stood out and what surprised him.
 3. **Episodes.** Cut each interview into episodes. One episode is one concrete situation of uncertainty: what happened, what the member did, who they went to, how others reacted, and what they do differently now. Episodes are the unit for linking practices to learning.
-4. **Open coding in the members' own words.** These are the first-order concepts. Use the member's phrase where possible ("it's part of the process", "you can't get a holiday from a startup"), otherwise a short descriptive phrase (Corley & Gioia, 2004, p. 183).
+4. **Open coding in the members' own words.** These are the first-order concepts. Use the member's phrase where possible ("it's part of the process", "you can't get a holiday from a startup"), otherwise a short descriptive phrase (Corley & Gioia, 2004, p. 183). Expect many codes at first, then merge similar ones down to roughly 25 to 30 (Gioia et al., 2013, p. 20).
 5. **Layer tag for each code:**
    - `practice`: what happens in the programme or community (pitches, coaches, peer talks, the midterm cut, co-founder testing);
    - `learning`: what the member says they now think or do differently;
    - `context`: earlier experience and personal situation, kept as an alternative explanation.
 6. **Hidden-curriculum flag.** Flag every unwritten norm a member describes ("you have to put in the hard work", "pivoting is not failure", "show your progress"). Check each against the programme's public material, saved with the date and a screenshot. A norm counts as hidden curriculum when the official material does not state it. Write "not found in public material collected on [date]", never "absent".
-7. **Double coding.**
-   - Abhinav and one teammate code the same first interview and compare.
-   - Then each interview gets a second coder, and every disagreement is discussed and logged.
-   - Where the insider author is personally involved in an account, a teammate is the main coder and he only reviews. This adapts the insider and outsider roles of Gioia & Chittipeddi (1991, p. 436), where one researcher was a "bona fide participant" and the other did "a more objective analysis of the data".
+7. **Team check of the results.** Abhinav codes alone and keeps a decision log (what was merged, renamed or dropped, and why). Franka and Tanja do not code. Instead they check the results: for each theme in the data structure, they read its quotes and say whether the quotes support it, and they challenge any theme that seems to come from the insider's own experience rather than the members' words. This adapts the insider and outsider roles of Gioia & Chittipeddi (1991, p. 436), where one researcher was a "bona fide participant" and the other did "a more objective analysis of the data".
 8. **Second-order themes.** Group first-order concepts into themes in research language, using Section 2's concepts where they fit (experiential learning, peer learning, hidden curriculum, uncertainty as doubt that blocks action). For each theme, record which members support it and which segments contradict it.
 9. **Aggregate dimensions.** Two to four of them. Draw the data structure figure.
 10. **Contrary evidence.** Keep Person B's critical account visible as a contrasting case, not an outlier to drop. Check whether earlier start-ups, research careers, banking or corporate work explain a learning better than the programme does (Eisenhardt, 1989).
@@ -53,8 +50,9 @@ The codebook (code name, definition, include/exclude rule, paraphrased example) 
 ## Trustworthiness (for Section 3)
 
 - A data record: transcripts, memos, the coding sheet and the change log, kept privately (Corley & Gioia, 2004, p. 184).
-- Peer debriefing: the two teammates challenge the insider author's codes.
-- An audit of codes against transcripts by the teammate who did not code that interview.
+- Assumptions memo written by the insider author before coding.
+- Decision log of every merge, rename and drop during coding.
+- Peer debriefing: the two teammates check each theme against its quotes and challenge it (step 7).
 - Optional: a one-page theme summary sent to the five members, with their replies logged as one more check, not as proof (Birt et al., 2016).
 
 ## References used here
@@ -73,4 +71,4 @@ The codebook (code name, definition, include/exclude rule, paraphrased example) 
 - Pratt, M. G. (2009). For the lack of a boilerplate. *Academy of Management Journal, 52*(5), 856-862. https://doi.org/10.5465/amj.2009.44632557
 - Pratt, M. G., Sonenshein, S., & Feldman, M. S. (2022). Moving beyond templates. *Organizational Research Methods, 25*(2), 211-238. https://doi.org/10.1177/1094428120927466
 
-Page numbers for Gioia et al. (2013), Gioia et al. (2022) and Pratt (2009) still need checking against the full text; see `PLAN.md`.
+Gioia et al. (2013) checked against the full text (pages 20 to 22 approximate, from a ResearchGate copy; confirm before final citation). Gioia et al. (2022) and Pratt (2009) not yet checked against full text.

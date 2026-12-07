@@ -9,16 +9,28 @@ Seminar paper for the **Advanced Seminar Entrepreneurship for a Cause**, TUM Sch
 - **Uncertainty:** doubt that blocks or delays action (McMullen & Shepherd, 2006). This is different from technical problems that have a known solution (Townsend et al., 2018).
 - **Data:** five semi-structured interviews with members of one batch (November 2026), analysed inductively following Gioia et al. (2013).
 
+## Start here
+
+| If you want to… | Open |
+|---|---|
+| Know what we found, in plain words | [`analysis/findings.md`](analysis/findings.md) |
+| See the figures and tables for Section 4 | [`analysis/output/`](analysis/output/) |
+| Understand how the interviews were coded | [`analysis/how-we-code.md`](analysis/how-we-code.md) |
+| See who writes what, and the timeline | [`PLAN.md`](PLAN.md) |
+
 ## What is in this repository
 
 | Path | What it is for |
 |---|---|
-| `PLAN.md` | Working plan: paper structure, who writes what, the analysis steps for Section 4, timeline and open decisions |
+| `PLAN.md` | Working plan: paper structure, who writes what, timeline |
+| `analysis/findings.md` | The results in plain words: answer to the research question, claim check, Section 4 outline, propositions, limits |
+| `analysis/output/` | Figure 1 (data structure), Figure 2 (model) and Tables A to D, generated from the coding. Labels and counts only |
+| `analysis/codebook.csv` | Every label used in coding: definition, theme, dimension. Opens in Excel |
+| `analysis/rules.csv` | The unwritten rules members describe |
+| `analysis/how-we-code.md` | How the coding works, step by step, with a worked example |
+| `analysis/method.md`, `analysis/results-map.md` | The method as planned before coding (Gioia), and the evidence rules for each result level |
 | `materials/interview-guide.md` | The interview guide used for all five interviews |
-| `analysis/how-we-code.md` | **Start here.** How we actually code the interviews: tools, pipeline, data cleaning, the coding sheet, worked examples from transcript to finding |
-| `tools/` | Two Python scripts: `segment.py` (transcripts to coding sheet) and `summarise.py` (coded sheet to data structure and counts). They contain no data |
-| `analysis/results-map.md` | The three levels of results and the evidence each needs, candidate findings, and who needs what from whom |
-| `analysis/method.md` | How we code the interviews and build Section 4 (Results): steps, figure and table formats, checks |
+| `tools/` | `segment.py` (transcripts to turn sheet), `analyse.py` (codes to figures and tables), `backup.sh`. They contain no data |
 
 ## Data protection
 

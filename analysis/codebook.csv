@@ -1,0 +1,38 @@
+key,no,concept,definition,theme_id,theme,dimension_id,dimension
+U_cofounder,1,"""Is this the right co-founder or team?""","Doubt about whom to found with: fit, commitment, whether to split or which team to join.",T01,Doubt about who to build with,D1,Facing uncertainty
+U_idea_market,2,"""Which idea, which market, which way in?""","Doubt about which problem or idea to pursue, whether the market wants it, and how to approach customers.",T02,Doubt about what to build and how to sell it,D1,Facing uncertainty
+U_chance,3,"""More a chance than a risk""","How the member frames uncertainty in general: as opportunity, room for growth, or a constant to live with.",T03,Uncertainty as a chance with a price,D1,Facing uncertainty
+U_life_fit,4,"""It has to fit my life""","Founding weighed against family, a job, money or long-term plans.",T03,Uncertainty as a chance with a price,D1,Facing uncertainty
+U_women_doubt,5,"""Women doubt themselves more""",Observation that women founders and jurors show more self-doubt. One member only.,T04,Self-doubt among women founders,D1,Facing uncertainty
+P_peer_progress,6,"""What they did in one week""","Seeing peers' visible progress, speed or bold moves (outreach volume, interns, walking into offices).",T05,Seeing what is possible,D2,Learning from the community
+P_driven_crowd,7,"""A crowd of people like me""","Being among driven, like-minded people who want to build.",T05,Seeing what is possible,D2,Learning from the community
+P_peer_knowhow,8,"""Ask how they did it""","Peers pass on tips, methods and their own experience, usually when asked specifically.",T06,Borrowing peers' know-how,D2,Learning from the community
+P_coaches,9,"""Coaches in the same space as us""","Coaches and organisers used to talk doubts through; close in age and stage, so honesty is possible.",T07,Sounding boards close to your stage,D2,Learning from the community
+P_direct_feedback,10,"""Direct, even harsh, feedback""",Members or coaches say plainly what they think; criticism helps to rethink.,T07,Sounding boards close to your stage,D2,Learning from the community
+P_shared_struggle,11,"""Everybody's struggling""",A reference group with the same problems to share the pain with.,T07,Sounding boards close to your stage,D2,Learning from the community
+P_workshops,12,"""This was emphasised a lot""","Workshops and speakers in the official programme (iteration, sunk-cost trap, founder stories).",T08,Methods taught in workshops,D2,Learning from the community
+P_on_own,13,"""More on your own""","Support that did not reach the member: coach unavailable or mismatched, decisions made alone, content not deep.",T09,Support that did not reach the member,D2,Learning from the community
+R_cofounder_testing,14,"""Testing a co-founder is not failure""",Trying out co-founders and splitting up is treated as normal.,T10,Trial and error is normal,D3,Unwritten rules and their costs
+R_pivot,15,"""Pivoting is part of the process""",Changing the idea is expected and talked about openly.,T10,Trial and error is normal,D3,Unwritten rules and their costs
+R_mistakes_ok,16,"""It's okay to make mistakes""","You can show doubt, be honest about where you stand and not be the best all the time.",T10,Trial and error is normal,D3,Unwritten rules and their costs
+R_no_limit,17,"""There's no limit if you want to win""","No stated time limit; members are expected to commit fully, and low effort shows at the midterm.",T11,Effort without limits,D3,Unwritten rules and their costs
+R_visible,18,"""People need to see what you are doing""",Progress only counts if others can see it; results are checked.,T12,Make your progress visible,D3,Unwritten rules and their costs
+R_competition,19,"""Others are also your competition""",Members share details and feelings selectively because peers are also competitors.,T13,Guarded openness among competitors,D3,Unwritten rules and their costs
+R_signals,20,"""Say the right buzzwords""","Selection and the wider start-up scene reward prestige signals, buzzwords, B2B and co-founder count more than the product. One member.",T14,"Selection rewards signals, not substance",D3,Unwritten rules and their costs
+C_no_break,21,"""You can't get a holiday from a start-up""","Emotional strain, no room to pause, doubts parked for performance.",T15,The cost of the pace,D3,Unwritten rules and their costs
+C_fall_behind,22,"""You don't want to fall behind""",Pressure from comparison and competition; fear of criticism for unfinished work.,T15,The cost of the pace,D3,Unwritten rules and their costs
+C_disillusion,23,"""It's toxic""",Disillusion with selection and the start-up scene; turning away from it. One member.,T15,The cost of the pace,D3,Unwritten rules and their costs
+L_iterate,24,"""Hypothesis, test, reiterate""",Acting and testing in small steps instead of overthinking; trying even without the skills.,T16,Acting boldly and iterating,D4,Changed ways of coping
+L_possible,25,"""Now I know what is possible""","A reset of what seems achievable: more options, thinking bigger, braver, less risk-averse.",T16,Acting boldly and iterating,D4,Changed ways of coping
+L_alignment,26,"""Talk about alignment sooner""",Testing team fit early and explicitly; no promises before the match is clear.,T17,Testing team fit early,D4,Changed ways of coping
+L_stand_by,27,"""Stand by my decision""","Deciding and committing, and saying so clearly, without full certainty.",T18,Holding on under doubt,D4,Changed ways of coping
+L_persist,28,"""Don't discourage yourself too fast""",Staying motivated and continuing after setbacks.,T18,Holding on under doubt,D4,Changed ways of coping
+L_normal_doubt,29,"""I'm not the only one""",Own doubt feels normal and more manageable because others share it.,T18,Holding on under doubt,D4,Changed ways of coping
+L_many_views,30,"""Talk with many people, then pick what fits""",Collecting several views before deciding and choosing what suits one's own situation.,T19,Using others deliberately,D4,Changed ways of coping
+L_selective,31,"""Friends for feelings, peers for specifics""","Choosing whom to share what with: close circle for emotions, coaches or peers for expert questions.",T19,Using others deliberately,D4,Changed ways of coping
+F_earlier,32,"""Earlier jobs, studies, research, sport""","Coping the member says was learned before the programme: jobs, sport, research, migration, earlier start-ups.",T20,Coping learned earlier in life,D5,Foundations from outside the community
+F_own_way,33,"""My own way of deciding""","Personal decision habits the member does not attribute to anyone (imagining the worst case, research before asking).",T20,Coping learned earlier in life,D5,Foundations from outside the community
+F_no_course,34,"""No entrepreneurship course""",University offered no or only a short course on entrepreneurship or uncertainty.,T21,University taught little about founding,D5,Foundations from outside the community
+F_practice_not_lecture,35,"""By practicing it, not by reading lecture slides""","Coping with uncertainty is learned by doing, unlike courses or academia's fixed playbook.",T21,University taught little about founding,D5,Foundations from outside the community
+F_way_in,36,"""A way into the start-up scene""","Joined to get into the local ecosystem, meet people, or because no other programme takes founders this early.",T22,What members came for,D5,Foundations from outside the community
+F_test_fit,37,"""Find out quickly if founding is for me""",Joined to learn the start-up culture and test personal fit; the programme as preparation for afterwards.,T22,What members came for,D5,Foundations from outside the community

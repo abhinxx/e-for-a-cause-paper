@@ -1,6 +1,6 @@
 # Plan of action
 
-Status: 2 December 2026. Transcripts converted, anonymised and independently checked (local only). Analysis method decided (`analysis/method.md`). Course rules (slide 16): paper of **18 (±2) pages of text** including main tables and figures (references and appendices extra), plus a **15-minute presentation** in which every member speaks, plus an **individual contribution form**. **All due via Moodle by 16 December, 12am; one submission per team.** We treat that as the end of 15 December.
+Status: 7 December 2026. **All five interviews coded; figures, tables, quote table and results pack generated** (see [`analysis/findings.md`](analysis/findings.md)). Course rules (slide 16): paper of **18 (±2) pages of text** including main tables and figures (references and appendices extra), plus a **15-minute presentation** in which every member speaks, plus an **individual contribution form**. **All due via Moodle by 16 December, 12am; one submission per team.** We treat that as the end of 15 December.
 
 ## 1. Paper structure and owners
 
@@ -24,14 +24,14 @@ The paper text lives in the team's Typst project. This repository holds the anal
 
 ## 2. What Section 4 hands to the other sections
 
-These are the interfaces. Each is a file in `analysis/` (or the private coding sheet) that the other owners can use without reading the transcripts.
+These are the interfaces. Each is a file the other owners can use without reading the transcripts. **Status 7 Dec: items 1 to 6 are done**; the private ones are in `private/output/` and collected in `results-pack.pdf`, which Abhinav shares with the team directly (never via GitHub).
 
-1. **Sample table** (for Section 3): alias, how they joined (solo or team, with or without an idea), team status at interview, prior entrepreneurship course, interview length. Kept private and in the Typst project, because together these details identify members of the batch.
-2. **Codebook** (for Section 3): code names, definitions, examples paraphrased, not quoted.
-3. **Data structure figure** (Section 4, Figure 1): first-order concepts, second-order themes, aggregate dimensions, in the Gioia layout.
-4. **Representative quotes table** (Section 4, Table 2): two to three short quotes per second-order theme, labelled by alias. Lives in the Typst project, not in this public repo.
-5. **Process model** (end of Section 4, used by Section 5): how community practices lead to what members learn about coping with uncertainty, including the downsides.
-6. **Limitations list** (for Section 5): sample deviations, no organiser interview, insider role, AI transcription.
+1. **Sample table** (for Section 3): done, `private/output/table-1-sample.md`. Kept private and in the Typst project, because together these details identify members of the batch.
+2. **Codebook** (for Section 3): done, [`analysis/codebook.csv`](analysis/codebook.csv).
+3. **Data structure figure** (Section 4, Figure 1): done, [`analysis/output/figure-1-data-structure.svg`](analysis/output/figure-1-data-structure.svg).
+4. **Representative quotes table** (Section 4, Table 2): done, 47 verbatim quotes, `private/output/table-2-quotes.md`. Audio check pending.
+5. **Process model** (end of Section 4, used by Section 5): done, [`analysis/output/figure-2-model.svg`](analysis/output/figure-2-model.svg), with propositions P1 to P4 in `findings.md`.
+6. **Limitations list** (for Section 5): done, section 5 of `findings.md`.
 
 ## 3. Section 4 analysis method
 
@@ -49,21 +49,21 @@ Full texts to download through the library (for exact page numbers; save to `pri
 
 ## 4. Issues found in the data that the paper must handle
 
-- **No organiser interview.** The proposal planned one organiser for the official view. Replacement: a short document analysis of public programme material (website, application page, social posts) as the "official curriculum" baseline. This must be stated in Section 3.
+- **No organiser interview.** The proposal planned one organiser for the official view. Replacement: compare the unwritten rules (Table D in `analysis/output/README.md`) with the public E-Lab material. **Owner: Tanja, as part of the Discussion.** This must be stated in Section 3.
 - **The sample differs from the proposal's criterion** ("joined solo, formed a team"). Only one member clearly fits; the others joined with a team and split, left the programme at the midterm, or are still mostly solo. Section 3 should report this honestly and use the variation as contrast rather than hide it. Per-member details stay in the private sample table.
 - **Insider role.** Two transcripts mention the insider author by name (now blurred). The analysis must make sure his reading does not dominate any interview where he is personally involved.
 - **Interview E** has no date or duration in the file.
 - **Interview lengths** were 25 to 40 minutes, below the 45 to 60 minutes stated in the proposal.
 
-## 5. Timeline (dates to confirm once the deadline is known)
+## 5. Timeline
 
 | When | What | Who |
 |---|---|---|
-| By 4 Dec | Assumptions memo; public programme material saved with date (official-message check) | Abhinav |
-| By 6 Dec | All five interviews coded; first-order list frozen | Abhinav |
-| By 7 Dec | Quotes checked against audio | Interviewers |
-| By 8 Dec | Data structure, unwritten-rules table, model drafted; team checks themes against quotes | Abhinav; Franka and Tanja check |
-| By 10 Dec | Section 4 and data parts of Section 3 drafted; handed to Tanja for Discussion | Abhinav |
+| Done 7 Dec | All five interviews coded; data structure, unwritten rules, model, quote table, results pack | Abhinav |
+| By 9 Dec | Quotes used in the paper checked against the audio; date and length of interview E | Interviewers |
+| By 9 Dec | Team check: each theme against its quotes in the results pack | Franka and Tanja |
+| By 10 Dec | Section 4 and data parts of Section 3 written; handed to Tanja for Discussion | Abhinav |
+| By 11 Dec | Official-material comparison of the unwritten rules; Discussion drafted | Tanja |
 | By 13 Dec | Full draft; page count checked against 18 (±2) | All |
 | 14 to 15 Dec | Slides (every member speaks), contribution form, final read-through, PDF | All |
 | **15 Dec, 23:59** | Upload to Moodle (official: 16 Dec, 12am) | One person, tbd |

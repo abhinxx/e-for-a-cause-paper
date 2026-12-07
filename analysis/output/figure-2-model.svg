@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="495" viewBox="0 0 1100 495">
+<rect width="1100" height="495" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8a8a"/></marker></defs>
+<rect x="20" y="150" width="230" height="140" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="34" y="175" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a" text-anchor="start"><tspan x="34" dy="0">Facing uncertainty</tspan></text>
+<text x="34" y="197" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="34" dy="0">• Doubt about who to build with</tspan><tspan x="34" dy="15">   (4/5)</tspan><tspan x="34" dy="15">• Doubt about what to build and</tspan><tspan x="34" dy="15">   how to sell it (4/5)</tspan><tspan x="34" dy="15">• Uncertainty as a chance with a</tspan><tspan x="34" dy="15">   price (4/5)</tspan></text>
+<rect x="320" y="120" width="330" height="125" rx="8" fill="#e6eefc" stroke="#2f5fbf" stroke-width="1.8"/>
+<text x="334" y="145" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#173a80" text-anchor="start"><tspan x="334" dy="0">Learning from the community</tspan></text>
+<text x="334" y="167" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="334" dy="0">• Seeing what is possible (4/5)</tspan><tspan x="334" dy="15">• Borrowing peers&#x27; know-how (4/5)</tspan><tspan x="334" dy="15">• Sounding boards close to your stage (4/5)</tspan><tspan x="334" dy="15">• Methods taught in workshops (2/5)</tspan><tspan x="334" dy="15">• Support that did not reach the member (2/5)</tspan></text>
+<rect x="740" y="150" width="340" height="110" rx="8" fill="#ffffff" stroke="#333" stroke-width="1.8"/>
+<text x="754" y="175" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a" text-anchor="start"><tspan x="754" dy="0">Changed ways of coping</tspan></text>
+<text x="754" y="197" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="754" dy="0">• Acting boldly and iterating (4/5)</tspan><tspan x="754" dy="15">• Testing team fit early (2/5)</tspan><tspan x="754" dy="15">• Holding on under doubt (3/5)</tspan><tspan x="754" dy="15">• Using others deliberately (3/5)</tspan></text>
+<rect x="740" y="10" width="340" height="80" rx="8" fill="#fafafa" stroke="#8a8a8a" stroke-width="1.8" stroke-dasharray="6 4"/>
+<text x="754" y="35" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#1a1a1a" text-anchor="start"><tspan x="754" dy="0">Foundations from outside the community</tspan></text>
+<text x="754" y="57" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="754" dy="0">• Coping learned earlier in life (5/5)</tspan><tspan x="754" dy="15">• University taught little about founding (5/5)</tspan></text>
+<rect x="320" y="315" width="330" height="140" rx="8" fill="#fff6e5" stroke="#b7791f" stroke-width="1.8"/>
+<text x="334" y="340" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7a4d06" text-anchor="start"><tspan x="334" dy="0">Unwritten rules carry the practices</tspan></text>
+<text x="334" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="334" dy="0">• Trial and error is normal (4/5)</tspan><tspan x="334" dy="15">• Effort without limits (4/5)</tspan><tspan x="334" dy="15">• Make your progress visible (2/5)</tspan><tspan x="334" dy="15">• Guarded openness among competitors (3/5)</tspan><tspan x="334" dy="15">• One member: selection rewards signals, not</tspan><tspan x="334" dy="15">   substance (1/5)</tspan></text>
+<rect x="740" y="315" width="340" height="95" rx="8" fill="#fdecec" stroke="#b03a3a" stroke-width="1.8"/>
+<text x="754" y="340" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#7a1f1f" text-anchor="start"><tspan x="754" dy="0">Costs (4/5)</tspan></text>
+<text x="754" y="362" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#1a1a1a" text-anchor="start"><tspan x="754" dy="0">• You can&#x27;t get a holiday from a start-up (2/5)</tspan><tspan x="754" dy="15">• You don&#x27;t want to fall behind (2/5)</tspan><tspan x="754" dy="15">• It&#x27;s toxic (1/5)</tspan></text>
+<line x1="250" y1="220.0" x2="316" y2="220.0" stroke="#333" stroke-width="2" marker-end="url(#a)"/>
+<line x1="650" y1="205.0" x2="736" y2="205.0" stroke="#333" stroke-width="2.4" marker-end="url(#a)"/>
+<text x="693" y="179.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#173a80" text-anchor="middle"><tspan x="693" dy="0">4 of 5 members</tspan><tspan x="693" dy="14">link the two</tspan></text>
+<line x1="910" y1="90" x2="910" y2="146" stroke="#8a8a8a" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#g)"/>
+<text x="918" y="122.0" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start"><tspan x="918" dy="0">adds to</tspan></text>
+<line x1="485" y1="313" x2="485" y2="249" stroke="#b7791f" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="492" y="285" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#7a4d06" text-anchor="start"><tspan x="492" dy="0">shape</tspan></text>
+<line x1="650" y1="362.5" x2="736" y2="362.5" stroke="#b03a3a" stroke-width="1.8" marker-end="url(#a)"/>
+<text x="693" y="340.5" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="bold" fill="#7a1f1f" text-anchor="middle"><tspan x="693" dy="0">4 of 5 members</tspan><tspan x="693" dy="14">report a cost</tspan></text>
+<text x="20" y="483" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6b6b6b" text-anchor="start"><tspan x="20" dy="0">(n/5) = members who raised the theme. Linked = the member says the practice changed how they cope. Tentative model, built from five retrospective interviews.</tspan></text>
+</svg>

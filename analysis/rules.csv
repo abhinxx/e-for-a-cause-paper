@@ -1,0 +1,12 @@
+rule_id,rule,concept_key
+R1,"Testing a co-founder and splitting up is normal, not failure",R_cofounder_testing
+R2,Pivoting is part of the process,R_pivot
+R3,"There is no limit on time; low effort shows at the midterm",R_no_limit
+R4,"Make your progress visible, or it does not count",R_visible
+R5,"Share feelings with close friends; other members are also competition",R_competition
+R6,"Say the right things to the jury: prestige, buzzwords, B2B, a full team",R_signals
+R7,It is okay to make mistakes and to show doubt,R_mistakes_ok
+R8,Ask specific questions if you want help,P_peer_knowhow
+R9,"Learn from peers who are building, not from organisers",P_peer_knowhow
+R10,"Coaches are hard on you, as in the real world",P_direct_feedback
+R11,"It is not about winning, but about what you do afterwards",F_test_fit

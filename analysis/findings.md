@@ -82,7 +82,7 @@ Figure 2 connects the findings. Propositions for future research:
 - A change in coping counts as **community-related** only when the member makes the link in the same story. 16 such links were recorded, from 4 of 5 members. Another 6 links connect a rule or practice to a cost, also from 4 of 5 members.
 - Levels: a theme raised by at least 4 of 5 members is a main finding; 2 or 3 members, a supporting finding; 1 member, a contrast.
 - **Must be disclosed in Section 3:**
-  - The first-pass coding was done with an AI assistant and reviewed by the author; the course allows this only if it is disclosed.
+  - The first-pass coding was done with an AI assistant and reviewed by the author; state this as the course's AI-use rules require (check the exact wording on the course slides).
   - One author was a member of the batch (insider) and did not conduct interviews.
   - There was one coder, so there is no agreement score.
 

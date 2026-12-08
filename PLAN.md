@@ -1,6 +1,6 @@
 # Plan of action
 
-Status: 7 December 2026. **All five interviews coded; figures, tables, quote table and results pack generated** (see [`analysis/findings.md`](analysis/findings.md)). Course rules (slide 16): paper of **18 (±2) pages of text** including main tables and figures (references and appendices extra), plus a **15-minute presentation** in which every member speaks, plus an **individual contribution form**. **All due via Moodle by 16 December, 12am; one submission per team.** We treat that as the end of 15 December.
+Status: 8 December 2026. **All five interviews coded; second version of figures and tables ready for the paper** (see [`analysis/findings.md`](analysis/findings.md)). **Next: the four team checks in [`TEAM-GUIDE.md`](TEAM-GUIDE.md).** Course rules (slide 16): paper of **18 (±2) pages of text** including main tables and figures (references and appendices extra), plus a **15-minute presentation** in which every member speaks, plus an **individual contribution form**. **All due via Moodle by 16 December, 12am; one submission per team.** We treat that as the end of 15 December.
 
 ## 1. Paper structure and owners
 
@@ -24,14 +24,15 @@ The paper text lives in the team's Typst project. This repository holds the anal
 
 ## 2. What Section 4 hands to the other sections
 
-These are the interfaces. Each is a file the other owners can use without reading the transcripts. **Status 7 Dec: items 1 to 6 are done**; the private ones are in `private/output/` and collected in `results-pack.pdf`, which Abhinav shares with the team directly (never via GitHub).
+These are the interfaces. Each is a file the other owners can use without reading the transcripts. **Status 8 Dec: items 1 to 6 exist in a second version; the checks in TEAM-GUIDE are still open.** The private ones are in `private/output/` and collected in `results-pack.pdf`, which Abhinav shares with the team directly (never via GitHub).
 
 1. **Sample table** (for Section 3): done, `private/output/table-1-sample.md`. Kept private and in the Typst project, because together these details identify members of the batch.
 2. **Codebook** (for Section 3): done, [`analysis/codebook.csv`](analysis/codebook.csv).
 3. **Data structure figure** (Section 4, Figure 1): done, [`analysis/output/figure-1-data-structure.svg`](analysis/output/figure-1-data-structure.svg).
-4. **Representative quotes table** (Section 4, Table 2): done, 47 verbatim quotes, `private/output/table-2-quotes.md`. Audio check pending.
+4. **Representative quotes table** (Section 4, Table 2): done, two quotes per theme, `private/output/table-2-quotes.md`. Audio check pending (`private/output/audio-check.md`).
 5. **Process model** (end of Section 4, used by Section 5): done, [`analysis/output/figure-2-model.svg`](analysis/output/figure-2-model.svg), with propositions P1 to P4 in `findings.md`.
-6. **Limitations list** (for Section 5): done, section 5 of `findings.md`.
+6. **Limitations list** (for Section 5): done, section 6 of `findings.md`.
+7. **Paper tables 3 to 5** (Section 4): done, Tables B, C, D in [`analysis/output/README.md`](analysis/output/README.md). Table 5 needs Tanja's official-material column.
 
 ## 3. Section 4 analysis method
 
@@ -53,6 +54,7 @@ Full texts to download through the library (for exact page numbers; save to `pri
 - **The sample differs from the proposal's criterion** ("joined solo, formed a team"). Only one member clearly fits; the others joined with a team and split, left the programme at the midterm, or are still mostly solo. Section 3 should report this honestly and use the variation as contrast rather than hide it. Per-member details stay in the private sample table.
 - **Insider role.** Two transcripts mention the insider author by name (now blurred). The analysis must make sure his reading does not dominate any interview where he is personally involved.
 - **Interview E** has no date or duration in the file.
+- **Interviewers of C, D and E** are not recorded in the files. Section 3 states that the insider author conducted no interview; this must be confirmed.
 - **Interview lengths** were 25 to 40 minutes, below the 45 to 60 minutes stated in the proposal.
 
 ## 5. Timeline
@@ -60,6 +62,8 @@ Full texts to download through the library (for exact page numbers; save to `pri
 | When | What | Who |
 |---|---|---|
 | Done 7 Dec | All five interviews coded; data structure, unwritten rules, model, quote table, results pack | Abhinav |
+| Done 8 Dec | Second version: Table B on stories with rules, themes trimmed, paper-ready tables, team guide | Abhinav |
+| By 9 Dec | Blind second-reader check of 20 stories (TEAM-GUIDE task 2) | Franka |
 | By 9 Dec | Quotes used in the paper checked against the audio; date and length of interview E | Interviewers |
 | By 9 Dec | Team check: each theme against its quotes in the results pack | Franka and Tanja |
 | By 10 Dec | Section 4 and data parts of Section 3 written; handed to Tanja for Discussion | Abhinav |

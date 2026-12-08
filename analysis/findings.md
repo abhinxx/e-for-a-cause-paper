@@ -1,108 +1,80 @@
 # What we found: Section 4 in plain words
 
-**Owner:** Abhinav. **For:** Franka and Tanja, to write around; Tanja for the Discussion. **Status:** 7 December 2026. All five interviews are coded; the figures and tables are generated; quotes still need the audio check before they go into the paper.
+**Owner:** Abhinav. **For:** Franka and Tanja, to write around; Tanja for the Discussion. **Status:** 8 December 2026, second version. Themes cut from 22 to 15, Table B rebuilt on stories with written rules, figures redrawn for A4. **Not yet checked:** quotes against the audio, the blind second-reader check (TEAM-GUIDE task 2), Tanja's official-material check.
 
-**Answer to our research question.** Members learn to cope with entrepreneurial uncertainty mainly by watching and talking to peers who face the same uncertainty at the same time. Four of the five members describe a specific change in how they cope and trace it to something in the community: seeing what peers achieve, borrowing their know-how, and talking doubts through with coaches and peers at their own stage. The community adds to coping skills that all five bring from earlier jobs, studies, research and sport; it does not replace them. Unwritten rules carry these practices (trial and error is normal, effort has no limit, show your progress, be careful what you share with competitors) and they come with costs that four members describe.
+**Answer to our research question, as far as the data carries it.** Members say they learn to cope with entrepreneurial uncertainty mostly from peers and coaches who face the same uncertainty at the same time, not from formal teaching. Four of the five members credit the community with at least one change in how they cope, and each of the four does so at least once without being asked about the programme. The strongest pattern is the **sounding board**: talking to coaches and peers at the same stage makes doubt feel normal and helps members hold on to decisions (3 members credit this). Watching peers' weekly progress resets what members think is possible (2) and peers pass on concrete methods (3). All five bring coping from earlier jobs, research, sport or start-ups, so the community **adds to** what members already have. The same community also has unwritten rules (no limit on effort, show your progress, others are competition) and costs that four members describe. One member got nothing from it.
 
-Figures and counts: [`output/README.md`](output/README.md). Quotes: in the private results pack, not on GitHub.
+Figures and tables: [`output/README.md`](output/README.md). Quotes: private results pack, never on GitHub.
 
 ---
 
 ## 1. Does the data support our claim?
 
-Our claim: student-led communities complement other sources of learning and help members become better founders by learning to cope with uncertainty.
+Our claim: student-led communities **complement** other sources of learning and help members **cope with uncertainty** and become **better founders**.
 
 | Part of the claim | What the data shows | Verdict |
 |---|---|---|
-| The community **complements** other sources | All 5 bring coping from earlier life; all 5 say university taught them little about founding; 4 of 5 credit the community with a specific change (Table B) | **Supported** |
-| It **helps members cope** with uncertainty | 4 of 5 link a community practice to a change in how they cope, in their own words (Table C) | **Supported** for 4 of 5; the fifth member is a contrast case |
-| It works through **peers, not teaching** | Peer and coach practices: 4 of 5 each. Workshops: 2 of 5 | **Supported** |
-| There is a **hidden curriculum** | 5 unwritten rules described by at least 2 members (Table D) | **Supported**, once Tanja confirms the rules are not in the official material |
-| It makes them **better founders or ventures** | We did not measure outcomes. We have members' own accounts of acting differently | **Not supported as worded.** Write "members report coping differently", not "better founders" |
-| The community also **costs** something | 4 of 5 describe strain, fear of falling behind or disillusion | **Supported**, and it makes the paper more credible |
+| The community complements other sources | 5 of 5 bring coping from before; 4 of 5 credit the community with a change; nobody says the community replaced what they had (Table B) | **Supported** |
+| It helps members cope with uncertainty | 11 stories from 4 members. 8 describe acting differently now, 3 describe doubt feeling easier. 6 of the 11 were told without being asked about the programme | **Supported, with care.** Members' own accounts, one month in, one coder so far |
+| It works through peers, not teaching | Sounding boards credited by 4 members, peers' know-how and workshops by 3, peers' progress by 2. Only one member credits a workshop specifically; the rest is peers and coaches | **Supported** |
+| There is a hidden curriculum | 6 unwritten rules described by at least 2 members (Table D) | **Open** until Tanja checks them against the official E-Lab material |
+| Members become **better founders** | We measured no outcomes | **Not supported.** Write "members report coping differently", never "better founders" or "better ventures" |
+| It also costs something | 4 of 5 describe strain, fear of falling behind or disillusion | **Supported**, and it makes the paper more credible |
+| It works for everyone | One member credits the community with nothing and felt the support did not reach them; a second partly agrees | **No.** Report this as a contrast, do not hide it |
 
-## 2. The five findings (one subsection each in Section 4)
+## 2. Where each finding goes in Section 4
 
-### 4.1 Facing uncertainty
-Members' uncertainty is about **who to build with** (4 of 5) and **what to build and how to sell it** (4 of 5). Four describe uncertainty as a chance, but one that must fit their life (family, a full-time job). This sets the scene; keep it short.
+| Subsection | Finding | Members | Exhibit |
+|---|---|:-:|---|
+| 4.1 Facing uncertainty | Doubts about team, idea and market; uncertainty seen as a chance, but one with a price (family, a job) | 5; 4 | Figure 1, Table 2 |
+| 4.2 Learning from the community | Three practices: sounding boards, peers' know-how, seeing what is possible. Contrast: support that did not reach B and C | 4 each; contrast 2 | Table 4 (= Table C) |
+| 4.3 Unwritten rules and their costs | Trial and error is normal; unlimited effort that must show; guarded openness among competitors; the cost of the pace | 4, 5, 3, 4 | Table 5 (= Table D) |
+| 4.4 Brought and changed ways of coping | Foundations from earlier life (5); changes credited to the community: holding on under doubt, acting boldly and iterating, using others deliberately, testing team fit early | see Table B | Table 3 (= Table B) |
+| 4.5 Tentative model | How the pieces fit, propositions P1 to P4 | | Figure 2 |
 
-### 4.2 Learning from the community (the core of the paper)
-Three community practices do most of the work:
-- **Seeing what is possible (4 of 5).** Peers' weekly progress, outreach volume and bold moves reset what members think is achievable and how fast.
-- **Borrowing peers' know-how (4 of 5).** Peers pass on methods when asked specific questions: co-founder questions, how to approach customers, how they started.
-- **Sounding boards close to your stage (4 of 5).** Coaches and peers who struggle with the same things make doubt normal and speakable; some feedback is direct, even harsh, and members value it.
+**Important difference.** A theme can be *mentioned* by 4 members (Table A) but *credited to the community* by fewer (Table C). For example, 4 members mention "Acting boldly and iterating", but only two credit the community with it; another describes the same habit as brought from before the programme. The paper must use Table C numbers when it says "the community taught".
 
-Workshops matter less (2 of 5). For 2 of 5, support did not reach them (coach unavailable, or not understanding the technology).
+## 3. What changed since the first version, and why
 
-### 4.3 Unwritten rules and their costs
-| Rule | Members |
-|---|:-:|
-| Trial and error is normal: testing a co-founder, pivoting, making mistakes | 4 of 5 |
-| Effort has no limit; low effort shows at the midterm | 4 of 5 |
-| Share feelings with close friends; other members are also competition | 3 of 5 |
-| Make your progress visible, or it does not count | 2 of 5 |
-
-**Costs (4 of 5):** no room for a break, strain next to a job, fear of falling behind or of criticism for unfinished work. **Contrast:** one member experienced selection as rewarding signals (prestige, buzzwords, a full team) over substance and turned away from the start-up scene. Report this as a contrasting view, not a finding.
-
-### 4.4 Changed ways of coping
-- **Acting boldly and iterating (4 of 5):** hypothesis, test, reiterate; thinking bigger and being less risk-averse.
-- **Holding on under doubt (3 of 5):** standing by a decision without full certainty; feeling less alone in doubt.
-- **Using others deliberately (3 of 5):** many views before deciding; close friends for feelings, peers for specifics.
-- **Testing team fit early (2 of 5):** talking about alignment sooner, no promises before the match is clear.
-
-### 4.5 Foundations from outside the community
-All five bring coping from before (jobs, research, sport, earlier start-ups) and say university taught little about founding. All five joined for a way into the start-up scene or to test whether founding fits them. This is what makes the community a **complement**: it builds on these foundations.
-
-### 4.6 Tentative model and propositions
-Figure 2 connects the findings. Propositions for future research:
-- **P1.** In student-led start-up communities, peers' visible progress resets what members believe is achievable, which leads them to act sooner and more boldly under uncertainty.
-- **P2.** Coaches and peers at a similar stage make doubt speakable; this normalises uncertainty and helps members hold on to decisions without full certainty.
-- **P3.** Unwritten rules of trial and error, unlimited effort and competition speed up coping but also produce strain and guarded openness.
-- **P4.** Student-led communities complement prior experience: they add specific coping practices on top of foundations from earlier life rather than building coping from scratch.
-
-## 3. What goes into the paper
-
-| In the paper | Source | Where |
-|---|---|---|
-| Table 1. Sample | `private/output/table-1-sample.md` | Section 3 |
-| Figure 1. Data structure | `output/figure-1-data-structure.svg` | Start of Section 4 |
-| Short quotes in the text, 1 or 2 per theme | `private/output/table-2-quotes.md` | 4.1 to 4.5 |
-| Table 2. Representative quotes (full) | same file | Appendix |
-| Table 3. Unwritten rules | Table D in `output/README.md`, plus Tanja's official check | 4.3 |
-| Table B (where coping comes from) | `output/README.md` | 4.5, or appendix if pages are short |
-| Figure 2. Tentative model + P1 to P4 | `output/figure-2-model.svg` | 4.6 |
-| Evidence matrix (who supports which theme) | `private/output/evidence-matrix.md` | Appendix |
-
-**Page budget for Section 4:** about 6 of 18 pages. 4.2 gets the most space (about 1.5 pages), then 4.3 and 4.4 (about 1 page each).
-
-## 4. How the coding was done (for Section 3)
-
-- Every member answer in all five interviews was read and coded: 259 codes on 216 of 329 member turns. The rest are greetings, product technical detail and closings.
-- Codes were grouped bottom-up into 37 first-order concepts, 22 themes and 5 dimensions (Gioia et al., 2013). Definitions: [`codebook.csv`](codebook.csv).
-- A change in coping counts as **community-related** only when the member makes the link in the same story. 16 such links were recorded, from 4 of 5 members. Another 6 links connect a rule or practice to a cost, also from 4 of 5 members.
-- Levels: a theme raised by at least 4 of 5 members is a main finding; 2 or 3 members, a supporting finding; 1 member, a contrast.
-- **Must be disclosed in Section 3:**
-  - The first-pass coding was done with an AI assistant and reviewed by the author; state this as the course's AI-use rules require (check the exact wording on the course slides).
-  - One author was a member of the batch (insider) and did not conduct interviews.
-  - There was one coder, so there is no agreement score.
-
-## 5. Limits to state honestly
-
-- Five interviews from one batch, about one month into the programme: early experience, not long-term outcomes.
-- Members' own retrospective accounts. The model shows links members describe, not tested causes.
-- Turn counts are uneven (interview D is the longest), so the paper uses **member counts**, not turn counts.
-- No organiser interview. The official view comes from public material only.
-
-## 6. Open items and owners
-
-| Item | Owner |
+| Change | Why |
 |---|---|
-| Check every quote used in the paper against the audio | Interviewers |
-| Add date and length of interview E | Interviewer of E |
-| Compare the unwritten rules (Table D) with the official E-Lab material and the literature | Tanja (Discussion) |
-| Write Section 4 prose from this outline; Section 3 data part | Abhinav |
-| Read each theme against its quotes in the results pack: does the evidence hold? | Franka and Tanja |
+| Table B now counts **stories**, not coded answers | Counting answers made talkative members look bigger. D's interview is the longest and was 16 of 32 old "community" entries. Now one way of coping = one story, counted once |
+| Table B rules written down, with a **tie-break**: unclear goes to the weaker column | So a second reader can repeat it, and so we never overclaim |
+| Every story records **whether the interviewer asked about the programme** first | Leading questions are the main threat to "credited to the community" |
+| Themes cut from 22 to 15 in Figure 1 | Single-member themes (women founders' self-doubt, selection rewards signals) became **contrasts** in the text. "What members came for" moved to Section 3. "University taught little" merged into foundations. Fewer than 15 would have merged things members kept apart |
+| Figure 2 shows **how** each practice works, not counts | Counts are in the tables; the figure should explain the mechanism |
+| Two miscoded answers fixed | E-026 was coded as iterating but is still undecided (now uncertainty); C-032 was coded as iterating but is persistence |
+| Quote table: two quotes per theme from **two different members** where possible | A theme supported by one voice looks weaker than it is. Only "Testing team fit early" uses one member twice: D's story on it has no quotable line |
+| Three quotes marked **not to use** | Combined with the sample table they identify the member |
+
+## 4. Propositions for future research (end of Section 4)
+
+- **P1.** In student-led start-up communities, peers and coaches at a similar stage make doubt speakable, which helps members hold on to decisions without full certainty.
+- **P2.** Peers' visible weekly progress resets what members believe is achievable, which leads them to act sooner and more boldly.
+- **P3.** Unwritten rules of unlimited, visible effort speed up learning but also produce strain and guarded openness.
+- **P4.** Student-led communities add specific coping practices on top of foundations from earlier life rather than building coping from scratch, and they reach members unevenly.
+
+## 5. Must be disclosed in Section 3
+
+- First-pass coding and the sorting of stories were done with an AI assistant under Abhinav's direction. **Check the exact wording the course's AI rules require** before writing this sentence. Do not write that the coding was reviewed by an author until it has been.
+- One author was a member of the studied batch and conducted no interview.
+- One coder; a second author sorted 20 of the 32 stories blind (once task 2 is done). No agreement score is reported (O'Connor & Joffe, 2020).
+- Interviews were 25 to 40 minutes, shorter than the 45 to 60 in the proposal. No organiser was interviewed.
+- Only one member fits the proposal's sampling idea (joined solo, then formed a team). Say so and use the variation.
+
+## 6. Limits to state honestly
+
+- Five interviews from one batch, about one month into the programme: early experience, not outcomes.
+- Members' own accounts. The model shows links members describe, not tested causes.
+- 5 of the 11 community stories followed a question that mentioned the programme.
+- 113 of 329 member answers carry no code. Most are short (greetings, yes/no, product detail); the longer ones were reread and four were added.
+- Interview D is the longest and supplies 4 of the 11 community stories. Without D, every main theme still has at least three members, and three of the four members who credit the community remain.
+
+## 7. Open items
+
+Who does what, step by step: [`../TEAM-GUIDE.md`](../TEAM-GUIDE.md).
 
 ## References
 
-- Gioia, D. A., Corley, K. G., & Hamilton, A. L. (2013). Seeking qualitative rigor in inductive research. *Organizational Research Methods, 16*(1), 15-31. https://doi.org/10.1177/1094428112452151
+- Gioia, D. A., Corley, K. G., & Hamilton, A. L. (2013). Seeking qualitative rigor in inductive research: Notes on the Gioia methodology. *Organizational Research Methods, 16*(1), 15-31. https://doi.org/10.1177/1094428112452151
+- O'Connor, C., & Joffe, H. (2020). Intercoder reliability in qualitative research: Debates and practical guidelines. *International Journal of Qualitative Methods, 19*, 1-13. https://doi.org/10.1177/1609406919899220
